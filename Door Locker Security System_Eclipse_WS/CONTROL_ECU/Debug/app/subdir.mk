@@ -1,0 +1,27 @@
+################################################################################
+# Automatically-generated file. Do not edit!
+################################################################################
+
+# Add inputs and outputs from these tool invocations to the build variables 
+C_SRCS += \
+../app/CONTROL_ECU.c \
+../app/unitOfWork.c 
+
+OBJS += \
+./app/CONTROL_ECU.o \
+./app/unitOfWork.o 
+
+C_DEPS += \
+./app/CONTROL_ECU.d \
+./app/unitOfWork.d 
+
+
+# Each subdirectory must supply rules for building sources it contributes
+app/%.o: ../app/%.c app/subdir.mk
+	@echo 'Building file: $<'
+	@echo 'Invoking: AVR Compiler'
+	avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=8000000UL -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" -c -o "$@" "$<"
+	@echo 'Finished building: $<'
+	@echo ' '
+
+
